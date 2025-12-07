@@ -1,0 +1,49 @@
+{
+    "_ossapi_data": {
+        "match": {
+            "_ossapi_data": {
+                "id": 116420454,
+                "start_time": "2024-12-07T02:55:14+00:00",
+                "end_time": "2024-12-07T04:42:07+00:00",
+                "name": "OWC2024: (United States) VS (Australia)",
+                "_api": {
+                    "token_url": "https://osu.ppy.sh/oauth/token",
+                    "auth_code_url": "https://osu.ppy.sh/oauth/authorize",
+                    "base_url": "https://osu.ppy.sh/api/v2",
+                    "grant": "client",
+                    "client_id": "11775",
+                    "client_secret": "atzsFuwiYWeO3SMTopEk1Kuuk9Y2HVUusXgc62co",
+                    "redirect_uri": null,
+                    "scopes": [
+                        "public"
+                    ],
+                    "strict": false,
+                    "domain": "osu",
+                    "api_version": 20241024,
+                    "log": {
+                        "filters": [],
+                        "name": "ossapi.ossapiv2",
+                        "level": 0,
+                        "parent": {
+                            "filters": [],
+                            "name": "ossapi",
+                            "level": 0,
+                            "parent": {
+                                "filters": [],
+                                "name": "root",
+                                "level": 30,
+                                "parent": null,
+                                "propagate": true,
+                                "handlers": [],
+                                "disabled": false,
+                                "_cache": {}
+                            },
+                            "propagate": true,
+                            "handlers": [
+                                {
+                                    "filters": [],
+                                    "_name": null,
+                                    "level": 0,
+                                    "formatter": null,
+                                    "_closed": false,
+                                    "lock": 
