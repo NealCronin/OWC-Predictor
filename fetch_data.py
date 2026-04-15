@@ -3,9 +3,12 @@ from ossapi import Ossapi
 import time
 import os
 import requests
+from dotenv import load_dotenv
 
-client_id = "11775"
-client_secret = "atzsFuwiYWeO3SMTopEk1Kuuk9Y2HVUusXgc62co"
+load_dotenv()
+
+client_id = os.getenv("CLIENT_ID")
+client_secret = os.getenv("CLIENT_SECRET")
 
 match_ids_df = pd.read_csv('OWC Match IDS - Sheet 1.csv')
 
